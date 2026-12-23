@@ -1,0 +1,58 @@
+{
+  "page": "/work/leasing/",
+  "title": "Leasing migration, Abhijit Mishra",
+  "about": "How I moved 2,500 commercial leasing listings to a building-based data model across 4 repositories with zero data differences.",
+  "sections": [
+    {
+      "title": "Leasing migration",
+      "text": "Two and a half thousand listings, all repeating the building they were in. This is how they got one."
+    },
+    {
+      "title": "The same building, described again and again.",
+      "text": [
+        "Each office for lease carried its own copy of the building: the address, the map pin, the lifts, the photos. Copies drift. Fix one, and the others stay wrong.",
+        "So a building became a record of its own. It has floors, floors have units, and a listing only points at one."
+      ]
+    },
+    {
+      "title": "One building, taken apart",
+      "text": "Pick a layer to go inside it."
+    },
+    {
+      "title": "The road never closed.",
+      "text": "2,500 live listings had to move to a new home while people kept searching. So I built the new road next to the old one."
+    },
+    {
+      "title": "How to move live data and still sleep.",
+      "items": [
+        {
+          "term": "Order first",
+          "text": "29 tickets across 4 repositories, sorted so that nothing ever needs a thing that is not there yet."
+        },
+        {
+          "term": "Write twice",
+          "text": "Every save goes to the old shape and the new one. For a while, both are true."
+        },
+        {
+          "term": "Compare every night",
+          "text": "A job reads both sides and reports each difference. The number to reach was zero."
+        },
+        {
+          "term": "Switch slowly",
+          "text": "Reading moves over one screen at a time, each behind its own switch that can go back."
+        },
+        {
+          "term": "Keep the way back",
+          "text": "Each script writes down what it changed. That journal can run in reverse."
+        }
+      ]
+    },
+    {
+      "numbers": {
+        "buildings created in one production run": "2,445",
+        "data differences after it": "0",
+        "lines of regression specs behind it": "11,900"
+      }
+    }
+  ]
+}

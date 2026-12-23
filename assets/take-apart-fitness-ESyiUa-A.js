@@ -1,0 +1,1 @@
+var e=`/assets/take-apart-fitness-B-AW7P86.glb`;export{e as default};

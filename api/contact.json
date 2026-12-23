@@ -1,0 +1,23 @@
+{
+  "page": "/contact/",
+  "title": "Contact Abhijit Mishra",
+  "about": "Email, LinkedIn, GitHub and résumé.",
+  "name": "Abhijit Mishra",
+  "role": "Backend engineer",
+  "contact": {
+    "email": "abhijit25mishra@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/abhijitmishra250/",
+    "github": "https://github.com/Abhijit25Mishra",
+    "resume": "/abhijit-mishra-resume.pdf"
+  },
+  "sections": [
+    {
+      "title": "Connect with me",
+      "text": "Write me an email, or find me on LinkedIn and GitHub."
+    },
+    {
+      "title": "Good morning",
+      "text": "I answer email in the morning."
+    }
+  ]
+}

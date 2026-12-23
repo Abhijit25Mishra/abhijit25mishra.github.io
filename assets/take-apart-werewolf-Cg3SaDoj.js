@@ -1,0 +1,1 @@
+var e=`/assets/take-apart-werewolf-B4Kj95vW.glb`;export{e as default};

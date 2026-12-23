@@ -1,0 +1,49 @@
+{
+  "page": "/work/markets/",
+  "title": "Three markets, Abhijit Mishra",
+  "about": "How one Node.js backend serves India, the UK and the UAE without mixing data.",
+  "sections": [
+    {
+      "title": "Three markets, one backend",
+      "text": "Pull the lever. The same listing changes its money, its measures, its language and its street."
+    },
+    {
+      "title": "One wrong query, and London shows offices in Delhi.",
+      "text": [
+        "Running three countries on three copies of the code is slow. Running them on one is dangerous: every read has to know whose question it is answering.",
+        "I built the layer that settles this before any business code runs. The address of the request decides the market, the market narrows every query, and an address nobody knows gets nothing at all."
+      ]
+    },
+    {
+      "title": "Follow one request",
+      "text": "Choose a country and scroll."
+    },
+    {
+      "title": "The junction",
+      "text": "Platforms, gate, signal box, vault. Open any of them."
+    },
+    {
+      "title": "Why it holds.",
+      "items": [
+        {
+          "term": "Closed by default",
+          "text": "A new host is refused until someone lists it on purpose."
+        },
+        {
+          "term": "The linter is the guard",
+          "text": "My own ESLint rules fail the build when a place query has no market on it. It protects code I will never see."
+        },
+        {
+          "term": "First only watch",
+          "text": "The gate ran in log-only mode before it was allowed to refuse anyone."
+        }
+      ]
+    },
+    {
+      "numbers": {
+        "markets on one Node.js backend": "3",
+        "API calls a day from London and the UAE": "11,000"
+      }
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "page": "/work/locality/",
+  "title": "Locality platform, Abhijit Mishra",
+  "about": "How I built the locality and geo platform at myHQ: polygon relations, duplicates, boundary overrides and points of interest on MongoDB.",
+  "sections": [
+    {
+      "title": "Locality platform",
+      "text": "Every office search starts with a place. I build the system that knows where places begin and end."
+    },
+    {
+      "title": "People search by place. Computers only know points.",
+      "text": [
+        "Someone types the name of a neighbourhood and expects offices in it, near it, and not across the river. For that, a neighbourhood has to be a shape with a border, a parent and neighbours.",
+        "I own that part of myHQ: the shapes, the rules between them, and the admin tool the data team works in every day."
+      ]
+    },
+    {
+      "title": "How places relate",
+      "text": "Drag one place over another. The system decides if they are neighbours, if one is inside the other, or if they are the same place twice."
+    },
+    {
+      "title": "Every shape knows its family.",
+      "text": [
+        "Next to, inside, around, an extension of. The database works it out from the borders, so nobody has to type it in. When one border moves, a background queue goes round the neighbours and checks each of them again."
+      ]
+    },
+    {
+      "title": "Twins and loops",
+      "text": "The same place gets entered twice under two spellings. And a parent can never be its own grandchild."
+    },
+    {
+      "title": "Moving a boundary",
+      "text": "Maps are wrong sometimes. A person can correct a border, and has to say why."
+    },
+    {
+      "title": "Then the smaller questions, which are never small.",
+      "items": [
+        {
+          "term": "What gets shown",
+          "text": "Not every shape deserves a page. Rules decide which places a visitor sees, and the reason is stored next to the answer."
+        },
+        {
+          "term": "Finding the place",
+          "text": "A new office arrives with an address and a pin. The system finds the locality it belongs to, and checks the pin is in the right country first."
+        },
+        {
+          "term": "Points of interest",
+          "text": "Stations, parks and landmarks sit on the same map, so “near the station” is a real distance."
+        },
+        {
+          "term": "Retiring the old map",
+          "text": "There was an older collection for regions. I moved its data over with a scripted migration and a runbook, then switched it off."
+        }
+      ]
+    },
+    {
+      "title": "Pull it apart",
+      "text": "The whole platform as one object. Every layer opens."
+    },
+    {
+      "numbers": {
+        "merged pull requests across 6 repositories": "106",
+        "calls a month to the admin tool I rebuilt": "20,000+"
+      }
+    }
+  ]
+}

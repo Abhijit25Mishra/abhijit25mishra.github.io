@@ -1,0 +1,33 @@
+{
+  "page": "/work/werewolf/",
+  "title": "Werewolf, Abhijit Mishra",
+  "about": "A real-time party game for friends in one room, each on their own phone, with the server as the moderator.",
+  "sections": [
+    {
+      "title": "Werewolf",
+      "text": "Friends in a room. Some of them are wolves. The phone knows who you are, and tells nobody else."
+    },
+    {
+      "title": "Every phone knows something different",
+      "text": "Pick up a phone at the table."
+    },
+    {
+      "title": "The rule: a phone only gets what its owner may know.",
+      "text": [
+        "In most online games the secret is already on your device and the app just does not draw it. Here the server never sends it. Open the network tab and you still learn nothing.",
+        "To prove that, bots played 200 full games, and a test read every message each of them was sent."
+      ]
+    },
+    {
+      "title": "Under the table",
+      "text": "Rooms, rules, roles and the bots that play all night."
+    },
+    {
+      "numbers": {
+        "roles": "17",
+        "bot games to prove no secret leaks": "200",
+        "days to build it, from a written plan": "2"
+      }
+    }
+  ]
+}

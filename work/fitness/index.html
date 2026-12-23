@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fitness booking agent, Abhijit Mishra</title>
+<meta name="description" content="A WhatsApp agent that logs my workouts and books my classes, with a daily limit on what it may spend.">
+<meta name="theme-color" content="#0b1533">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Fitness booking agent, Abhijit Mishra">
+<meta property="og:description" content="A WhatsApp agent that logs my workouts and books my classes, with a daily limit on what it may spend.">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/json" href="/api/work/fitness.json">
+<script>(function(){var d=document.documentElement,s={};try{s={theme:localStorage.getItem('theme'),seen:sessionStorage.getItem('seen')}}catch(e){}d.dataset.theme=s.theme||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark');d.classList.add('js');if(location.pathname==='/'&&!s.seen&&!location.hash&&!matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('gate')})()</script>
+  <script type="module" crossorigin src="/assets/shell-CE0athBf.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/shell-C1JmDr39.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="top">
+  <a class="who" href="/">Abhijit<span class="wide"> Mishra</span></a>
+  <nav aria-label="Main"><a href="/#work">Work</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/abhijit-mishra-resume.pdf">Résumé</a></nav>
+  <div class="tools"><button type="button" id="themeSwitch">Light</button><div class="reader" role="group" aria-label="Show this page"><button type="button" id="forPeople" aria-pressed="true"><span class="wide">For </span>people</button><button type="button" id="forMachines" aria-pressed="false"><span class="wide">For </span>machines</button></div></div>
+</header>
+<main id="main" data-page="fitness" data-api="/api/work/fitness.json" tabindex="-1">
+<section class="scene" aria-label="Fitness booking agent"><div class="stage" data-scene="fitness-chat" data-pair="ember"><div class="plain"><h1>Fitness booking agent</h1><p>A chat on my phone that knows my week and books my next class.</p></div></div></section>
+<section class="say" data-pair="ember"><h2>I wanted to talk about training, not manage a calendar.</h2><div><p>The app I train with has no public way in, so I worked out how it talks to its own server and built an agent on top. I tell it how today went. It picks what comes next and books it.</p><p>Some bookings run on a schedule, with nobody typing anything.</p></div></section>
+<section class="scene" aria-label="What is in the phone"><div class="stage" data-scene="take-apart" data-pair="ember" data-object="fitness"><div class="plain"><h2>What is in the phone</h2><p>A chat, a planner, a clock and a coin box.</p></div></div></section>
+<section class="steps" data-pair="ember"><h2>Cheap on purpose.</h2><ol><li><h3>Three sizes of model</h3><p>Three model tiers, so an easy message never wakes the expensive one.</p></li><li><h3>A daily budget</h3><p>There is a cap on what it may spend in a day. That is a rule in the code, not a hope.</p></li></ol></section>
+<section class="next" data-pair="rose"><a href="/work/invoices/"><span>Next</span><strong>Invoice workflow</strong><em>One sentence a week, and my tax claims file themselves.</em></a></section>
+</main>
+</body>
+</html>

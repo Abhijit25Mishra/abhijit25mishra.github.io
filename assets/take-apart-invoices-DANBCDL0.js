@@ -1,0 +1,1 @@
+var e=`/assets/take-apart-invoices-DNn5jmum.glb`;export{e as default};

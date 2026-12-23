@@ -1,0 +1,1 @@
+var e=`/assets/take-apart-markets-Cu_dQbbC.glb`;export{e as default};

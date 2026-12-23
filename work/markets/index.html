@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Three markets, Abhijit Mishra</title>
+<meta name="description" content="How one Node.js backend serves India, the UK and the UAE without mixing data.">
+<meta name="theme-color" content="#0b1533">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Three markets, Abhijit Mishra">
+<meta property="og:description" content="How one Node.js backend serves India, the UK and the UAE without mixing data.">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/json" href="/api/work/markets.json">
+<script>(function(){var d=document.documentElement,s={};try{s={theme:localStorage.getItem('theme'),seen:sessionStorage.getItem('seen')}}catch(e){}d.dataset.theme=s.theme||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark');d.classList.add('js');if(location.pathname==='/'&&!s.seen&&!location.hash&&!matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('gate')})()</script>
+  <script type="module" crossorigin src="/assets/shell-CE0athBf.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/shell-C1JmDr39.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="top">
+  <a class="who" href="/">Abhijit<span class="wide"> Mishra</span></a>
+  <nav aria-label="Main"><a href="/#work">Work</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/abhijit-mishra-resume.pdf">Résumé</a></nav>
+  <div class="tools"><button type="button" id="themeSwitch">Light</button><div class="reader" role="group" aria-label="Show this page"><button type="button" id="forPeople" aria-pressed="true"><span class="wide">For </span>people</button><button type="button" id="forMachines" aria-pressed="false"><span class="wide">For </span>machines</button></div></div>
+</header>
+<main id="main" data-page="markets" data-api="/api/work/markets.json" tabindex="-1">
+<section class="scene" aria-label="Three markets, one backend"><div class="stage" data-scene="market-switch" data-pair="harbour"><div class="plain"><h1>Three markets, one backend</h1><p>Pull the lever. The same listing changes its money, its measures, its language and its street.</p></div></div></section>
+<section class="say" data-pair="harbour"><h2>One wrong query, and London shows offices in Delhi.</h2><div><p>Running three countries on three copies of the code is slow. Running them on one is dangerous: every read has to know whose question it is answering.</p><p>I built the layer that settles this before any business code runs. The address of the request decides the market, the market narrows every query, and an address nobody knows gets nothing at all.</p></div></section>
+<section class="scene" aria-label="Follow one request"><div class="stage" data-scene="one-request" data-pair="harbour"><div class="plain"><h2>Follow one request</h2><p>Choose a country and scroll.</p></div></div></section>
+<section class="scene" aria-label="The junction"><div class="stage" data-scene="take-apart" data-pair="harbour" data-object="markets"><div class="plain"><h2>The junction</h2><p>Platforms, gate, signal box, vault. Open any of them.</p></div></div></section>
+<section class="steps" data-pair="harbour"><h2>Why it holds.</h2><ol><li><h3>Closed by default</h3><p>A new host is refused until someone lists it on purpose.</p></li><li><h3>The linter is the guard</h3><p>My own ESLint rules fail the build when a place query has no market on it. It protects code I will never see.</p></li><li><h3>First only watch</h3><p>The gate ran in log-only mode before it was allowed to refuse anyone.</p></li></ol></section>
+<section class="facts" data-pair="harbour"><dl><div><dt>3</dt><dd>markets on one Node.js backend</dd></div><div><dt>11,000</dt><dd>API calls a day from London and the UAE</dd></div></dl></section>
+<section class="next" data-pair="amber-day"><a href="/work/agents/"><span>Next</span><strong>Overnight agents</strong><em>Two AI agents, one reviewer, one night, 27 of 29 tickets.</em></a></section>
+</main>
+</body>
+</html>

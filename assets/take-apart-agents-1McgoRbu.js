@@ -1,0 +1,1 @@
+var e=`/assets/take-apart-agents-BrsNJHFv.glb`;export{e as default};

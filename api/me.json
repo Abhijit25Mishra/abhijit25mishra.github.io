@@ -1,0 +1,73 @@
+{
+  "page": "/",
+  "title": "Abhijit Mishra, backend engineer",
+  "about": "Backend engineer. Locality platform, live data migrations and one backend for three countries. Seven projects you can pull apart.",
+  "name": "Abhijit Mishra",
+  "role": "Backend engineer",
+  "contact": {
+    "email": "abhijit25mishra@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/abhijitmishra250/",
+    "github": "https://github.com/Abhijit25Mishra",
+    "resume": "/abhijit-mishra-resume.pdf"
+  },
+  "sections": [
+    {
+      "title": "Abhijit Mishra",
+      "text": "Backend engineer. I build the locality platform, the data moves and the market layer behind an office marketplace."
+    },
+    {
+      "title": "Seven things I built. Pull them apart.",
+      "text": [
+        "Pick a project and it opens into its parts. Pick a part and it opens again. Keep going until you have seen enough, or until there is nothing left to open."
+      ]
+    },
+    {
+      "title": "All projects on one block",
+      "text": "Pick a building to go inside."
+    },
+    {
+      "title": "Projects",
+      "items": [
+        {
+          "name": "Locality platform",
+          "about": "The system that knows where a place begins and ends.",
+          "get": "/api/work/locality.json"
+        },
+        {
+          "name": "Leasing migration",
+          "about": "2,500 live listings moved to a new shape, and not one difference in the data.",
+          "get": "/api/work/leasing.json"
+        },
+        {
+          "name": "Three markets",
+          "about": "India, the UK and the UAE on one backend, and never in the same query.",
+          "get": "/api/work/markets.json"
+        },
+        {
+          "name": "Overnight agents",
+          "about": "Two AI agents, one reviewer, one night, 27 of 29 tickets.",
+          "get": "/api/work/agents.json"
+        },
+        {
+          "name": "Werewolf",
+          "about": "A party game where the server keeps everyone’s secret.",
+          "get": "/api/work/werewolf.json"
+        },
+        {
+          "name": "Fitness booking agent",
+          "about": "I text it how the workout went. It books the next one.",
+          "get": "/api/work/fitness.json"
+        },
+        {
+          "name": "Invoice workflow",
+          "about": "One sentence a week, and my tax claims file themselves.",
+          "get": "/api/work/invoices.json"
+        }
+      ]
+    },
+    {
+      "title": "Good morning",
+      "text": "That was one night. Want to talk about the next one?"
+    }
+  ]
+}

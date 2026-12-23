@@ -1,0 +1,50 @@
+{
+  "page": "/work/agents/",
+  "title": "Overnight agents, Abhijit Mishra",
+  "about": "How I split a migration into 29 tickets and let two AI agents build it overnight behind strict guard rails.",
+  "sections": [
+    {
+      "title": "Overnight agents",
+      "text": "29 tickets, two AI agents, one night. I wrote the program that ran it."
+    },
+    {
+      "title": "The hard part was not the agents. It was the tickets.",
+      "text": [
+        "An agent does what the ticket says, so the ticket has to be right. I cut the leasing migration into 29 tickets and 100 steps, and gave each step a check that either passes or fails.",
+        "By morning 27 were built, reviewed and open as pull requests. Two were not. I like that number more than a round one."
+      ]
+    },
+    {
+      "title": "The night office",
+      "text": "Who sat where, and who was allowed to touch what."
+    },
+    {
+      "title": "What an agent may never do.",
+      "items": [
+        {
+          "term": "Push on its own",
+          "text": "Every ticket becomes a pull request, and a reviewer reads each one."
+        },
+        {
+          "term": "Rewrite history",
+          "text": "No forced pushes, no resets. Every step stays visible."
+        },
+        {
+          "term": "Install things",
+          "text": "No new packages in the middle of the night."
+        },
+        {
+          "term": "Reach a real database",
+          "text": "A hook reads every command before it runs and stops the ones that try."
+        }
+      ]
+    },
+    {
+      "numbers": {
+        "tickets built in one night": "27 of 29",
+        "merged pull requests": "75",
+        "of the new code covered by tests": "99.5%"
+      }
+    }
+  ]
+}

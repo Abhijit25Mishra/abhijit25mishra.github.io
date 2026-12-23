@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leasing migration, Abhijit Mishra</title>
+<meta name="description" content="How I moved 2,500 commercial leasing listings to a building-based data model across 4 repositories with zero data differences.">
+<meta name="theme-color" content="#0b1533">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Leasing migration, Abhijit Mishra">
+<meta property="og:description" content="How I moved 2,500 commercial leasing listings to a building-based data model across 4 repositories with zero data differences.">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/json" href="/api/work/leasing.json">
+<script>(function(){var d=document.documentElement,s={};try{s={theme:localStorage.getItem('theme'),seen:sessionStorage.getItem('seen')}}catch(e){}d.dataset.theme=s.theme||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark');d.classList.add('js');if(location.pathname==='/'&&!s.seen&&!location.hash&&!matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('gate')})()</script>
+  <script type="module" crossorigin src="/assets/shell-CE0athBf.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/shell-C1JmDr39.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="top">
+  <a class="who" href="/">Abhijit<span class="wide"> Mishra</span></a>
+  <nav aria-label="Main"><a href="/#work">Work</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/abhijit-mishra-resume.pdf">Résumé</a></nav>
+  <div class="tools"><button type="button" id="themeSwitch">Light</button><div class="reader" role="group" aria-label="Show this page"><button type="button" id="forPeople" aria-pressed="true"><span class="wide">For </span>people</button><button type="button" id="forMachines" aria-pressed="false"><span class="wide">For </span>machines</button></div></div>
+</header>
+<main id="main" data-page="leasing" data-api="/api/work/leasing.json" tabindex="-1">
+<section class="scene" aria-label="Leasing migration"><div class="stage" data-scene="listing-shapes" data-pair="burgundy"><div class="plain"><h1>Leasing migration</h1><p>Two and a half thousand listings, all repeating the building they were in. This is how they got one.</p></div></div></section>
+<section class="say" data-pair="burgundy"><h2>The same building, described again and again.</h2><div><p>Each office for lease carried its own copy of the building: the address, the map pin, the lifts, the photos. Copies drift. Fix one, and the others stay wrong.</p><p>So a building became a record of its own. It has floors, floors have units, and a listing only points at one.</p></div></section>
+<section class="scene" aria-label="One building, taken apart"><div class="stage" data-scene="take-apart" data-pair="burgundy" data-object="leasing"><div class="plain"><h2>One building, taken apart</h2><p>Pick a layer to go inside it.</p></div></div></section>
+<section class="scene" aria-label="The road never closed."><div class="stage" data-scene="two-bridges" data-pair="burgundy"><div class="plain"><h2>The road never closed.</h2><p>2,500 live listings had to move to a new home while people kept searching. So I built the new road next to the old one.</p></div></div></section>
+<section class="steps" data-pair="burgundy"><h2>How to move live data and still sleep.</h2><ol><li><h3>Order first</h3><p>29 tickets across 4 repositories, sorted so that nothing ever needs a thing that is not there yet.</p></li><li><h3>Write twice</h3><p>Every save goes to the old shape and the new one. For a while, both are true.</p></li><li><h3>Compare every night</h3><p>A job reads both sides and reports each difference. The number to reach was zero.</p></li><li><h3>Switch slowly</h3><p>Reading moves over one screen at a time, each behind its own switch that can go back.</p></li><li><h3>Keep the way back</h3><p>Each script writes down what it changed. That journal can run in reverse.</p></li></ol></section>
+<section class="facts" data-pair="burgundy"><dl><div><dt>2,445</dt><dd>buildings created in one production run</dd></div><div><dt>0</dt><dd>data differences after it</dd></div><div><dt>11,900</dt><dd>lines of regression specs behind it</dd></div></dl></section>
+<section class="next" data-pair="harbour"><a href="/work/markets/"><span>Next</span><strong>Three markets</strong><em>India, the UK and the UAE on one backend, and never in the same query.</em></a></section>
+</main>
+</body>
+</html>

@@ -1,0 +1,35 @@
+{
+  "page": "/work/fitness/",
+  "title": "Fitness booking agent, Abhijit Mishra",
+  "about": "A WhatsApp agent that logs my workouts and books my classes, with a daily limit on what it may spend.",
+  "sections": [
+    {
+      "title": "Fitness booking agent",
+      "text": "A chat on my phone that knows my week and books my next class."
+    },
+    {
+      "title": "I wanted to talk about training, not manage a calendar.",
+      "text": [
+        "The app I train with has no public way in, so I worked out how it talks to its own server and built an agent on top. I tell it how today went. It picks what comes next and books it.",
+        "Some bookings run on a schedule, with nobody typing anything."
+      ]
+    },
+    {
+      "title": "What is in the phone",
+      "text": "A chat, a planner, a clock and a coin box."
+    },
+    {
+      "title": "Cheap on purpose.",
+      "items": [
+        {
+          "term": "Three sizes of model",
+          "text": "Three model tiers, so an easy message never wakes the expensive one."
+        },
+        {
+          "term": "A daily budget",
+          "text": "There is a cap on what it may spend in a day. That is a rule in the code, not a hope."
+        }
+      ]
+    }
+  ]
+}

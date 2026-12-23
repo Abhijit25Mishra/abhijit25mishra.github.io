@@ -1,0 +1,1 @@
+var e=`/assets/take-apart-leasing-CpACSBm4.glb`;export{e as default};

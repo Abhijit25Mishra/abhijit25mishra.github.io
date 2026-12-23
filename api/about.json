@@ -1,0 +1,97 @@
+{
+  "page": "/about/",
+  "title": "About Abhijit Mishra",
+  "about": "Who I am, where I have worked, and a face that answers questions.",
+  "sections": [
+    {
+      "title": "About me",
+      "text": "I move live systems, and in the morning nothing is broken."
+    },
+    {
+      "title": "Ask me something",
+      "text": "Press a question and the face answers out loud."
+    },
+    {
+      "title": "Work",
+      "items": [
+        {
+          "when": "January 2026 to now",
+          "where": "myHQ",
+          "what": "Software Development Engineer 1",
+          "text": "Office and coworking marketplace. I own the locality platform, moved the leasing data to a new model, and built the layer that lets one backend serve three countries. 457 merged pull requests in the first ten months, the most of 19 engineers."
+        },
+        {
+          "when": "May 2024 to November 2025",
+          "where": "Reliance Jio Platforms",
+          "what": "Software Development Engineer, backend",
+          "text": "Owned the self-care backend for Jio PC and CloudBusiness, from the first login code to the subscription. Designed a payment flow across three teams: one shared transaction ID, a redirect to pay, then asking for the status until it is certain."
+        },
+        {
+          "when": "May to October 2023",
+          "where": "Reliance Jio Platforms",
+          "what": "Data engineering intern",
+          "text": "Streaming data from Kafka through NiFi, and Hive queries that read only the part they need."
+        },
+        {
+          "when": "2020 to 2024",
+          "where": "IIIT Kottayam",
+          "what": "B.Tech in Computer Science and Engineering",
+          "text": "And a lot of competitive programming: ACM ICPC regional finalist at rank 72, Codeforces Specialist, rank 82 of more than 18,000 in a CodeChef contest, top 1.5% of 400,000 in Flipkart Grid 5.0."
+        }
+      ]
+    },
+    {
+      "title": "Skills",
+      "items": [
+        {
+          "name": "Languages",
+          "list": [
+            "JavaScript (Node.js)",
+            "TypeScript",
+            "Java",
+            "Python",
+            "C++",
+            "SQL"
+          ]
+        },
+        {
+          "name": "Backend and data",
+          "list": [
+            "Express",
+            "Spring Boot",
+            "Socket.IO",
+            "MongoDB with geospatial queries",
+            "Elasticsearch",
+            "Redis",
+            "MySQL",
+            "PostgreSQL"
+          ]
+        },
+        {
+          "name": "Running it",
+          "list": [
+            "AWS",
+            "Docker",
+            "Kubernetes",
+            "GitHub Actions",
+            "Azure DevOps",
+            "Elastic APM",
+            "Sentry",
+            "Mocha",
+            "JUnit 5"
+          ]
+        },
+        {
+          "name": "Working with AI",
+          "list": [
+            "Claude Code hooks",
+            "skills and sub-agents",
+            "git worktrees",
+            "MCP servers",
+            "token budgets"
+          ]
+        }
+      ]
+    }
+  ]
+}

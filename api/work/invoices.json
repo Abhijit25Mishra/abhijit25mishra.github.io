@@ -1,0 +1,39 @@
+{
+  "page": "/work/invoices/",
+  "title": "Invoice workflow, Abhijit Mishra",
+  "about": "An agent that drives an Android phone, collects invoices, checks them and files each claim exactly once.",
+  "sections": [
+    {
+      "title": "Invoice workflow",
+      "text": "One prompt. Then a phone taps itself through the delivery apps, finds the receipts and files them."
+    },
+    {
+      "title": "The boring hour of every week.",
+      "text": [
+        "Food invoices hide in three apps and an inbox. Each one needs the right tax code and the right total, and each may be claimed once.",
+        "Now an agent works through a written runbook on an Android phone. When a screen does not look as expected, it looks again before it taps."
+      ]
+    },
+    {
+      "title": "The desk that runs itself",
+      "text": "Phone, tray, lamp, ledger."
+    },
+    {
+      "title": "Three rules it follows.",
+      "items": [
+        {
+          "term": "Check before you claim",
+          "text": "Tax code and total are read from the PDF, not from the app."
+        },
+        {
+          "term": "Look before you tap",
+          "text": "A failed step means: read the screen, think, try again."
+        },
+        {
+          "term": "Once, exactly once",
+          "text": "A ledger remembers every claim, so running it twice changes nothing."
+        }
+      ]
+    }
+  ]
+}

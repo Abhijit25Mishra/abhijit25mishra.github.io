@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Locality platform, Abhijit Mishra</title>
+<meta name="description" content="How I built the locality and geo platform at myHQ: polygon relations, duplicates, boundary overrides and points of interest on MongoDB.">
+<meta name="theme-color" content="#0b1533">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Locality platform, Abhijit Mishra">
+<meta property="og:description" content="How I built the locality and geo platform at myHQ: polygon relations, duplicates, boundary overrides and points of interest on MongoDB.">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/json" href="/api/work/locality.json">
+<script>(function(){var d=document.documentElement,s={};try{s={theme:localStorage.getItem('theme'),seen:sessionStorage.getItem('seen')}}catch(e){}d.dataset.theme=s.theme||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark');d.classList.add('js');if(location.pathname==='/'&&!s.seen&&!location.hash&&!matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('gate')})()</script>
+  <script type="module" crossorigin src="/assets/shell-CE0athBf.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/shell-C1JmDr39.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="top">
+  <a class="who" href="/">Abhijit<span class="wide"> Mishra</span></a>
+  <nav aria-label="Main"><a href="/#work">Work</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/abhijit-mishra-resume.pdf">Résumé</a></nav>
+  <div class="tools"><button type="button" id="themeSwitch">Light</button><div class="reader" role="group" aria-label="Show this page"><button type="button" id="forPeople" aria-pressed="true"><span class="wide">For </span>people</button><button type="button" id="forMachines" aria-pressed="false"><span class="wide">For </span>machines</button></div></div>
+</header>
+<main id="main" data-page="locality" data-api="/api/work/locality.json" tabindex="-1">
+<section class="scene" aria-label="Locality platform"><div class="stage" data-scene="locality-map" data-pair="cobalt"><div class="plain"><h1>Locality platform</h1><p>Every office search starts with a place. I build the system that knows where places begin and end.</p></div></div></section>
+<section class="say" data-pair="cobalt"><h2>People search by place. Computers only know points.</h2><div><p>Someone types the name of a neighbourhood and expects offices in it, near it, and not across the river. For that, a neighbourhood has to be a shape with a border, a parent and neighbours.</p><p>I own that part of myHQ: the shapes, the rules between them, and the admin tool the data team works in every day.</p></div></section>
+<section class="scene" id="relate" aria-label="How places relate"><div class="stage" data-scene="polygon-lab" data-pair="cobalt" data-mode="relate"><div class="plain"><h2>How places relate</h2><p>Drag one place over another. The system decides if they are neighbours, if one is inside the other, or if they are the same place twice.</p></div></div></section>
+<section class="say isTight" data-pair="cobalt"><h2>Every shape knows its family.</h2><div><p>Next to, inside, around, an extension of. The database works it out from the borders, so nobody has to type it in. When one border moves, a background queue goes round the neighbours and checks each of them again.</p></div></section>
+<section class="scene" id="twins" aria-label="Twins and loops"><div class="stage" data-scene="polygon-lab" data-pair="cobalt" data-mode="twins"><div class="plain"><h2>Twins and loops</h2><p>The same place gets entered twice under two spellings. And a parent can never be its own grandchild.</p></div></div></section>
+<section class="scene" id="override" aria-label="Moving a boundary"><div class="stage" data-scene="polygon-lab" data-pair="cobalt" data-mode="override"><div class="plain"><h2>Moving a boundary</h2><p>Maps are wrong sometimes. A person can correct a border, and has to say why.</p></div></div></section>
+<section class="steps" data-pair="cobalt"><h2>Then the smaller questions, which are never small.</h2><ol><li id="shown"><h3>What gets shown</h3><p>Not every shape deserves a page. Rules decide which places a visitor sees, and the reason is stored next to the answer.</p></li><li id="detect"><h3>Finding the place</h3><p>A new office arrives with an address and a pin. The system finds the locality it belongs to, and checks the pin is in the right country first.</p></li><li id="points"><h3>Points of interest</h3><p>Stations, parks and landmarks sit on the same map, so “near the station” is a real distance.</p></li><li id="retire"><h3>Retiring the old map</h3><p>There was an older collection for regions. I moved its data over with a scripted migration and a runbook, then switched it off.</p></li></ol></section>
+<section class="scene" aria-label="Pull it apart"><div class="stage" data-scene="take-apart" data-pair="cobalt" data-object="locality"><div class="plain"><h2>Pull it apart</h2><p>The whole platform as one object. Every layer opens.</p></div></div></section>
+<section class="facts" data-pair="cobalt"><dl><div><dt>106</dt><dd>merged pull requests across 6 repositories</dd></div><div><dt>20,000+</dt><dd>calls a month to the admin tool I rebuilt</dd></div></dl></section>
+<section class="next" data-pair="burgundy"><a href="/work/leasing/"><span>Next</span><strong>Leasing migration</strong><em>2,500 live listings moved to a new shape, and not one difference in the data.</em></a></section>
+</main>
+</body>
+</html>

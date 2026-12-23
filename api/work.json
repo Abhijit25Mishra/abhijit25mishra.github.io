@@ -1,0 +1,51 @@
+[
+  {
+    "name": "Locality platform",
+    "when": "2026 to now, myHQ",
+    "about": "The system that knows where a place begins and ends.",
+    "page": "/work/locality/",
+    "get": "/api/work/locality.json"
+  },
+  {
+    "name": "Leasing migration",
+    "when": "2026, myHQ",
+    "about": "2,500 live listings moved to a new shape, and not one difference in the data.",
+    "page": "/work/leasing/",
+    "get": "/api/work/leasing.json"
+  },
+  {
+    "name": "Three markets",
+    "when": "2026, myHQ",
+    "about": "India, the UK and the UAE on one backend, and never in the same query.",
+    "page": "/work/markets/",
+    "get": "/api/work/markets.json"
+  },
+  {
+    "name": "Overnight agents",
+    "when": "2026",
+    "about": "Two AI agents, one reviewer, one night, 27 of 29 tickets.",
+    "page": "/work/agents/",
+    "get": "/api/work/agents.json"
+  },
+  {
+    "name": "Werewolf",
+    "when": "Side project",
+    "about": "A party game where the server keeps everyone’s secret.",
+    "page": "/work/werewolf/",
+    "get": "/api/work/werewolf.json"
+  },
+  {
+    "name": "Fitness booking agent",
+    "when": "Side project, in daily use",
+    "about": "I text it how the workout went. It books the next one.",
+    "page": "/work/fitness/",
+    "get": "/api/work/fitness.json"
+  },
+  {
+    "name": "Invoice workflow",
+    "when": "Side project, weekly",
+    "about": "One sentence a week, and my tax claims file themselves.",
+    "page": "/work/invoices/",
+    "get": "/api/work/invoices.json"
+  }
+]

@@ -1,0 +1,1 @@
+var e=`/assets/take-apart-block-BSa3RGw1.glb`;export{e as default};

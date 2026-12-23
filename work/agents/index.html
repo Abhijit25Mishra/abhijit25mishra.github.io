@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Overnight agents, Abhijit Mishra</title>
+<meta name="description" content="How I split a migration into 29 tickets and let two AI agents build it overnight behind strict guard rails.">
+<meta name="theme-color" content="#0b1533">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Overnight agents, Abhijit Mishra">
+<meta property="og:description" content="How I split a migration into 29 tickets and let two AI agents build it overnight behind strict guard rails.">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/json" href="/api/work/agents.json">
+<script>(function(){var d=document.documentElement,s={};try{s={theme:localStorage.getItem('theme'),seen:sessionStorage.getItem('seen')}}catch(e){}d.dataset.theme=s.theme||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark');d.classList.add('js');if(location.pathname==='/'&&!s.seen&&!location.hash&&!matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('gate')})()</script>
+  <script type="module" crossorigin src="/assets/shell-CE0athBf.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/shell-C1JmDr39.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="top">
+  <a class="who" href="/">Abhijit<span class="wide"> Mishra</span></a>
+  <nav aria-label="Main"><a href="/#work">Work</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/abhijit-mishra-resume.pdf">Résumé</a></nav>
+  <div class="tools"><button type="button" id="themeSwitch">Light</button><div class="reader" role="group" aria-label="Show this page"><button type="button" id="forPeople" aria-pressed="true"><span class="wide">For </span>people</button><button type="button" id="forMachines" aria-pressed="false"><span class="wide">For </span>machines</button></div></div>
+</header>
+<main id="main" data-page="agents" data-api="/api/work/agents.json" tabindex="-1">
+<section class="scene" aria-label="Overnight agents"><div class="stage" data-scene="ticket-run" data-pair="amber-day"><div class="plain"><h1>Overnight agents</h1><p>29 tickets, two AI agents, one night. I wrote the program that ran it.</p></div></div></section>
+<section class="say" data-pair="amber-day"><h2>The hard part was not the agents. It was the tickets.</h2><div><p>An agent does what the ticket says, so the ticket has to be right. I cut the leasing migration into 29 tickets and 100 steps, and gave each step a check that either passes or fails.</p><p>By morning 27 were built, reviewed and open as pull requests. Two were not. I like that number more than a round one.</p></div></section>
+<section class="scene" aria-label="The night office"><div class="stage" data-scene="take-apart" data-pair="amber-day" data-object="agents"><div class="plain"><h2>The night office</h2><p>Who sat where, and who was allowed to touch what.</p></div></div></section>
+<section class="steps" data-pair="amber-day"><h2>What an agent may never do.</h2><ol><li><h3>Push on its own</h3><p>Every ticket becomes a pull request, and a reviewer reads each one.</p></li><li><h3>Rewrite history</h3><p>No forced pushes, no resets. Every step stays visible.</p></li><li><h3>Install things</h3><p>No new packages in the middle of the night.</p></li><li><h3>Reach a real database</h3><p>A hook reads every command before it runs and stops the ones that try.</p></li></ol></section>
+<section class="facts" data-pair="amber-day"><dl><div><dt>27 of 29</dt><dd>tickets built in one night</dd></div><div><dt>75</dt><dd>merged pull requests</dd></div><div><dt>99.5%</dt><dd>of the new code covered by tests</dd></div></dl></section>
+<section class="next" data-pair="forest"><a href="/work/werewolf/"><span>Next</span><strong>Werewolf</strong><em>A party game where the server keeps everyone’s secret.</em></a></section>
+</main>
+</body>
+</html>
